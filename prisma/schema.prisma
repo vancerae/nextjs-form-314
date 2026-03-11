@@ -49,4 +49,12 @@ model StudentData {
   level   Level
   gpa     Int
   major   Major
+  instructor Instructor
+}
+
+enum Instructor {
+  Conner
+  Moore
+  Morita
+  Port
 }
